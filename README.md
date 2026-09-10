@@ -1,2 +1,2 @@
 # zerox
-# régle de confidentialitée
+# régle de confidentialité
